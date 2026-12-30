@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+*.onnx
+*.bin
+*.exe
+*.obj
+*.o
+build/
+voice_ref.wav
